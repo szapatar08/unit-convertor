@@ -38,7 +38,7 @@ body {
     width: 150px;
     background-color: rgba(0, 0, 0, 0);
     border: 2px solid #B295FF;
-    font-size: 80px;
+    font-size: 50px;
     text-align: center;
     -moz-appearance: textfield;
     appearance: textfield;
@@ -54,4 +54,29 @@ body {
     color: black;
     border-radius: 20px;
     cursor: pointer;
+}
+
+#calculations {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    background-color: #1F2937;
+    padding: 5vh 10vw;
+}
+
+#calculations article {
+    background-color: #273549;
+    text-align: center;
+    padding: 3vh 2vw;
+    border-radius: 10px;
+}
+
+#calculations article h2 {
+    color: #CCC1FF;
+    font-size: 1.5rem;
+}
+
+#calculations article p {
+    color: white;
+    margin-top: 10px;
 }
